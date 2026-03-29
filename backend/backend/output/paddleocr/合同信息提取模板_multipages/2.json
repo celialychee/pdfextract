@@ -1,0 +1,339 @@
+{
+    "input_path": "./input/合同信息提取模板_multipages.pdf",
+    "page_index": 2,
+    "page_count": 3,
+    "width": 1191,
+    "height": 1684,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": true,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "第十条 其他条款",
+            "block_bbox": [
+                176,
+                149,
+                350,
+                177
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    176.0,
+                    149.0
+                ],
+                [
+                    350.0,
+                    149.0
+                ],
+                [
+                    350.0,
+                    177.0
+                ],
+                [
+                    176.0,
+                    177.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "10.1 本合同未尽事宜，双方可签订补充协议，补充协议与本合同具有同等效力。",
+            "block_bbox": [
+                175,
+                202,
+                946,
+                228
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    175.0,
+                    202.0
+                ],
+                [
+                    946.0,
+                    202.0
+                ],
+                [
+                    946.0,
+                    228.0
+                ],
+                [
+                    175.0,
+                    228.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "10.2 本合同一式两份，甲乙双方各执一份，自签字盖章之日起生效。",
+            "block_bbox": [
+                176,
+                254,
+                837,
+                280
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    176.0,
+                    254.0
+                ],
+                [
+                    837.0,
+                    254.0
+                ],
+                [
+                    837.0,
+                    280.0
+                ],
+                [
+                    176.0,
+                    280.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "标的物清单",
+            "block_bbox": [
+                536,
+                306,
+                653,
+                332
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    536.0,
+                    306.0
+                ],
+                [
+                    653.0,
+                    306.0
+                ],
+                [
+                    653.0,
+                    332.0
+                ],
+                [
+                    536.0,
+                    332.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>标的物名称</td><td>标的物编号</td><td>标的物数量</td></tr><tr><td>A</td><td>2233</td><td>1</td></tr><tr><td>B</td><td>4457</td><td>2</td></tr></table>",
+            "block_bbox": [
+                179,
+                352,
+                1017,
+                450
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    179.0,
+                    352.0
+                ],
+                [
+                    1017.0,
+                    352.0
+                ],
+                [
+                    1017.0,
+                    450.0
+                ],
+                [
+                    179.0,
+                    450.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8581463694572449,
+                "coordinate": [
+                    176,
+                    149,
+                    350,
+                    177
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        176.0,
+                        149.0
+                    ],
+                    [
+                        350.0,
+                        149.0
+                    ],
+                    [
+                        350.0,
+                        177.0
+                    ],
+                    [
+                        176.0,
+                        177.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8435197472572327,
+                "coordinate": [
+                    175,
+                    202,
+                    946,
+                    228
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        175.0,
+                        202.0
+                    ],
+                    [
+                        946.0,
+                        202.0
+                    ],
+                    [
+                        946.0,
+                        228.0
+                    ],
+                    [
+                        175.0,
+                        228.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8322277069091797,
+                "coordinate": [
+                    176,
+                    254,
+                    837,
+                    280
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        176.0,
+                        254.0
+                    ],
+                    [
+                        837.0,
+                        254.0
+                    ],
+                    [
+                        837.0,
+                        280.0
+                    ],
+                    [
+                        176.0,
+                        280.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.7946687936782837,
+                "coordinate": [
+                    536,
+                    306,
+                    653,
+                    332
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        536.0,
+                        306.0
+                    ],
+                    [
+                        653.0,
+                        306.0
+                    ],
+                    [
+                        653.0,
+                        332.0
+                    ],
+                    [
+                        536.0,
+                        332.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9481290578842163,
+                "coordinate": [
+                    179,
+                    352,
+                    1017,
+                    450
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        179.0,
+                        352.0
+                    ],
+                    [
+                        1017.0,
+                        352.0
+                    ],
+                    [
+                        1017.0,
+                        450.0
+                    ],
+                    [
+                        179.0,
+                        450.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,3760 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        74,
+                        175,
+                        84
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                74,
+                                175,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        74,
+                                        175,
+                                        84
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u5408\u540c\u7f16\u53f7:1234567",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        100,
+                        147,
+                        110
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                100,
+                                147,
+                                110
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        100,
+                                        147,
+                                        110
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7532\u65b9:\u7532\u516c\u53f8",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        126,
+                        147,
+                        137
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                126,
+                                147,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        126,
+                                        147,
+                                        137
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u4e59\u65b9:\u4e59\u516c\u53f8",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        151,
+                        184,
+                        163
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                151,
+                                184,
+                                163
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        151,
+                                        184,
+                                        163
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e00\u6761 \u5b9a\u4e49\u4e0e\u89e3\u91ca",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        178,
+                        499,
+                        207
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                178,
+                                499,
+                                207
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        178,
+                                        499,
+                                        207
+                                    ],
+                                    "score": 1.0,
+                                    "content": "1.1 \u201c\u9879\u76ee\u201d\uff1a\u6307\u7532\u65b9\u59d4\u6258\u4e59\u65b9\u5f00\u53d1\u7684\u8f6f\u4ef6\u7cfb\u7edf\uff0c\u5177\u4f53\u529f\u80fd\u9700\u6c42\u89c1\u9644\u4ef6\u300a\u6280\u672f\u9700\u6c42\u8bf4\u660e\u4e66\u300b\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        222,
+                        489,
+                        251
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                222,
+                                489,
+                                251
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        222,
+                                        489,
+                                        251
+                                    ],
+                                    "score": 1.0,
+                                    "content": "1.2 \u201c\u4ea4\u4ed8\u7269\u201d: \u5305\u62ec\u4f46\u4e0d\u9650\u4e8e\u6e90\u4ee3\u7801\u3001\u53ef\u6267\u884c\u6587\u4ef6\u3001\u6587\u6863\u3001\u6d4b\u8bd5\u62a5\u544a\u7b49 (\u8be6\u89c1\u9644\u4ef6\u300a\u4ea4\u4ed8\u6e05\u5355\u300b)\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        266,
+                        482,
+                        277
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                266,
+                                482,
+                                277
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        266,
+                                        482,
+                                        277
+                                    ],
+                                    "score": 1.0,
+                                    "content": "1.3 \u201c\u9a8c\u6536\u6807\u51c6\u201d\uff1a\u4ee5\u9644\u4ef6\u300a\u9a8c\u6536\u6807\u51c6\u300b\u4e3a\u51c6\uff0c\u9700\u6ee1\u8db3\u529f\u80fd\u3001\u6027\u80fd\u3001\u517c\u5bb9\u6027\u7b49\u8981\u6c42\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        292,
+                        206,
+                        303
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                292,
+                                206,
+                                303
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        292,
+                                        206,
+                                        303
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e8c\u6761 \u5f00\u53d1\u5185\u5bb9\u4e0e\u8303\u56f4",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        319,
+                        334,
+                        329
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                319,
+                                334,
+                                329
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        319,
+                                        334,
+                                        329
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2.1 \u4e59\u65b9\u5e94\u6309\u7167\u300a\u6280\u672f\u9700\u6c42\u8bf4\u660e\u4e66\u300b\u5b8c\u6210\u4ee5\u4e0b\u5de5\u4f5c\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        344,
+                        160,
+                        356
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                344,
+                                160,
+                                356
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        344,
+                                        160,
+                                        356
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7cfb\u7edf\u67b6\u6784\u8bbe\u8ba1\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        371,
+                        149,
+                        381
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                371,
+                                149,
+                                381
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        371,
+                                        149,
+                                        381
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u524d\u540e\u7aef\u5f00\u53d1\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        397,
+                        182,
+                        407
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                397,
+                                182,
+                                407
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        397,
+                                        182,
+                                        407
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6570\u636e\u5e93\u8bbe\u8ba1\u4e0e\u4f18\u5316:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        422,
+                        149,
+                        433
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                422,
+                                149,
+                                433
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        422,
+                                        149,
+                                        433
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6d4b\u8bd5\u4e0e\u8c03\u8bd5:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        449,
+                        172,
+                        460
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                449,
+                                172,
+                                460
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        449,
+                                        172,
+                                        460
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u90e8\u7f72\u4e0e\u4e0a\u7ebf\u652f\u6301\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        475,
+                        399,
+                        486
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                475,
+                                399,
+                                486
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        475,
+                                        399,
+                                        486
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2.2 \u8d85\u51fa\u7ea6\u5b9a\u8303\u56f4\u7684\u9700\u6c42\u53d8\u66f4\uff0c\u9700\u53cc\u65b9\u4e66\u9762\u786e\u8ba4\u5e76\u7b7e\u8ba2\u8865\u5145\u534f\u8bae\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        501,
+                        206,
+                        512
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                501,
+                                206,
+                                512
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        501,
+                                        206,
+                                        512
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e09\u6761 \u5f00\u53d1\u5468\u671f\u4e0e\u4ea4\u4ed8",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 15
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        527,
+                        385,
+                        538
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                527,
+                                385,
+                                538
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        527,
+                                        385,
+                                        538
+                                    ],
+                                    "score": 1.0,
+                                    "content": "3.1 \u603b\u5de5\u671f\uff1a\u81ea\u5408\u540c\u751f\u6548\u4e4b\u65e5\u8d77[XX]\u4e2a\u81ea\u7136\u65e5\u5185\u5b8c\u6210\u5f00\u53d1\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 16
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        554,
+                        157,
+                        564
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                554,
+                                157,
+                                564
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        554,
+                                        157,
+                                        564
+                                    ],
+                                    "score": 1.0,
+                                    "content": "3.2 \u5173\u952e\u8282\u70b9:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 17
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        579,
+                        198,
+                        591
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                579,
+                                198,
+                                591
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        579,
+                                        198,
+                                        591
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u9700\u6c42\u786e\u8ba4\uff1a\u7b2c $[X]$ \u65e5\uff1b",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 18
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        605,
+                        198,
+                        617
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                605,
+                                198,
+                                617
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        605,
+                                        198,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u539f\u578b\u4ea4\u4ed8\uff1a\u7b2c [X] \u65e5\uff1b",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 19
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        631,
+                        198,
+                        643
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                631,
+                                198,
+                                643
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        631,
+                                        198,
+                                        643
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6d4b\u8bd5\u7248\u672c\uff1a\u7b2c[X]\u65e5\uff1b",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 20
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        658,
+                        198,
+                        668
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                658,
+                                198,
+                                668
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        658,
+                                        198,
+                                        668
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6700\u7ec8\u4ea4\u4ed8\uff1a\u7b2c $[\\mathrm{X}]$ \u65e5\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 21
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        684,
+                        411,
+                        695
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                684,
+                                411,
+                                695
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        684,
+                                        411,
+                                        695
+                                    ],
+                                    "score": 1.0,
+                                    "content": "3.3 \u4e59\u65b9\u903e\u671f\u4ea4\u4ed8\u7684\uff0c\u6bcf\u5ef6\u8fdf\u4e00\u65e5\u6309\u5408\u540c\u603b\u989d\u7684 0.1% \u652f\u4ed8\u8fdd\u7ea6\u91d1\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 22
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        709,
+                        184,
+                        721
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                709,
+                                184,
+                                721
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        709,
+                                        184,
+                                        721
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u56db\u6761 \u8d39\u7528\u4e0e\u652f\u4ed8",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 23
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        86,
+                        736,
+                        337,
+                        747
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                736,
+                                337,
+                                747
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        736,
+                                        337,
+                                        747
+                                    ],
+                                    "score": 1.0,
+                                    "content": "4.1 \u603b\u91d1\u989d\uff1a\u4eba\u6c11\u5e01 [XX] \u5143\uff08\u5927\u5199\uff1a[\u91d1\u989d\u5927\u5199]\uff09\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 24
+                }
+            ],
+            "layout_bboxes": [],
+            "page_idx": 0,
+            "page_size": [
+                595.3200073242188,
+                841.9199829101562
+            ],
+            "_layout_tree": [],
+            "images": [],
+            "tables": [],
+            "interline_equations": [],
+            "discarded_blocks": [],
+            "need_drop": false,
+            "drop_reason": [],
+            "para_blocks": [
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        74,
+                        175,
+                        84
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                74,
+                                175,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        74,
+                                        175,
+                                        84
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u5408\u540c\u7f16\u53f7:1234567",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        100,
+                        147,
+                        110
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                100,
+                                147,
+                                110
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        100,
+                                        147,
+                                        110
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7532\u65b9:\u7532\u516c\u53f8",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        126,
+                        147,
+                        137
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                126,
+                                147,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        126,
+                                        147,
+                                        137
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u4e59\u65b9:\u4e59\u516c\u53f8",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        151,
+                        184,
+                        163
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                151,
+                                184,
+                                163
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        151,
+                                        184,
+                                        163
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e00\u6761 \u5b9a\u4e49\u4e0e\u89e3\u91ca",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        178,
+                        499,
+                        207
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                178,
+                                499,
+                                207
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        178,
+                                        499,
+                                        207
+                                    ],
+                                    "score": 1.0,
+                                    "content": "1.1 \u201c\u9879\u76ee\u201d\uff1a\u6307\u7532\u65b9\u59d4\u6258\u4e59\u65b9\u5f00\u53d1\u7684\u8f6f\u4ef6\u7cfb\u7edf\uff0c\u5177\u4f53\u529f\u80fd\u9700\u6c42\u89c1\u9644\u4ef6\u300a\u6280\u672f\u9700\u6c42\u8bf4\u660e\u4e66\u300b\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        222,
+                        489,
+                        251
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                222,
+                                489,
+                                251
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        222,
+                                        489,
+                                        251
+                                    ],
+                                    "score": 1.0,
+                                    "content": "1.2 \u201c\u4ea4\u4ed8\u7269\u201d: \u5305\u62ec\u4f46\u4e0d\u9650\u4e8e\u6e90\u4ee3\u7801\u3001\u53ef\u6267\u884c\u6587\u4ef6\u3001\u6587\u6863\u3001\u6d4b\u8bd5\u62a5\u544a\u7b49 (\u8be6\u89c1\u9644\u4ef6\u300a\u4ea4\u4ed8\u6e05\u5355\u300b)\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        266,
+                        482,
+                        277
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                266,
+                                482,
+                                277
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        266,
+                                        482,
+                                        277
+                                    ],
+                                    "score": 1.0,
+                                    "content": "1.3 \u201c\u9a8c\u6536\u6807\u51c6\u201d\uff1a\u4ee5\u9644\u4ef6\u300a\u9a8c\u6536\u6807\u51c6\u300b\u4e3a\u51c6\uff0c\u9700\u6ee1\u8db3\u529f\u80fd\u3001\u6027\u80fd\u3001\u517c\u5bb9\u6027\u7b49\u8981\u6c42\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        292,
+                        206,
+                        303
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                292,
+                                206,
+                                303
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        292,
+                                        206,
+                                        303
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e8c\u6761 \u5f00\u53d1\u5185\u5bb9\u4e0e\u8303\u56f4",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        319,
+                        334,
+                        329
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                319,
+                                334,
+                                329
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        319,
+                                        334,
+                                        329
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2.1 \u4e59\u65b9\u5e94\u6309\u7167\u300a\u6280\u672f\u9700\u6c42\u8bf4\u660e\u4e66\u300b\u5b8c\u6210\u4ee5\u4e0b\u5de5\u4f5c\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        344,
+                        160,
+                        356
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                344,
+                                160,
+                                356
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        344,
+                                        160,
+                                        356
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7cfb\u7edf\u67b6\u6784\u8bbe\u8ba1\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        371,
+                        149,
+                        381
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                371,
+                                149,
+                                381
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        371,
+                                        149,
+                                        381
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u524d\u540e\u7aef\u5f00\u53d1\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        397,
+                        182,
+                        407
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                397,
+                                182,
+                                407
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        397,
+                                        182,
+                                        407
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6570\u636e\u5e93\u8bbe\u8ba1\u4e0e\u4f18\u5316:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        422,
+                        149,
+                        433
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                422,
+                                149,
+                                433
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        422,
+                                        149,
+                                        433
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6d4b\u8bd5\u4e0e\u8c03\u8bd5:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        449,
+                        172,
+                        460
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                449,
+                                172,
+                                460
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        449,
+                                        172,
+                                        460
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u90e8\u7f72\u4e0e\u4e0a\u7ebf\u652f\u6301\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        475,
+                        399,
+                        486
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                475,
+                                399,
+                                486
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        475,
+                                        399,
+                                        486
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2.2 \u8d85\u51fa\u7ea6\u5b9a\u8303\u56f4\u7684\u9700\u6c42\u53d8\u66f4\uff0c\u9700\u53cc\u65b9\u4e66\u9762\u786e\u8ba4\u5e76\u7b7e\u8ba2\u8865\u5145\u534f\u8bae\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        501,
+                        206,
+                        512
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                501,
+                                206,
+                                512
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        501,
+                                        206,
+                                        512
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e09\u6761 \u5f00\u53d1\u5468\u671f\u4e0e\u4ea4\u4ed8",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 15,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        527,
+                        385,
+                        538
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                527,
+                                385,
+                                538
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        527,
+                                        385,
+                                        538
+                                    ],
+                                    "score": 1.0,
+                                    "content": "3.1 \u603b\u5de5\u671f\uff1a\u81ea\u5408\u540c\u751f\u6548\u4e4b\u65e5\u8d77[XX]\u4e2a\u81ea\u7136\u65e5\u5185\u5b8c\u6210\u5f00\u53d1\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 16,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        554,
+                        157,
+                        564
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                554,
+                                157,
+                                564
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        554,
+                                        157,
+                                        564
+                                    ],
+                                    "score": 1.0,
+                                    "content": "3.2 \u5173\u952e\u8282\u70b9:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 17,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        579,
+                        198,
+                        591
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                579,
+                                198,
+                                591
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        579,
+                                        198,
+                                        591
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u9700\u6c42\u786e\u8ba4\uff1a\u7b2c $[X]$ \u65e5\uff1b",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 18,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        605,
+                        198,
+                        617
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                605,
+                                198,
+                                617
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        605,
+                                        198,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u539f\u578b\u4ea4\u4ed8\uff1a\u7b2c [X] \u65e5\uff1b",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 19,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        631,
+                        198,
+                        643
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                631,
+                                198,
+                                643
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        631,
+                                        198,
+                                        643
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6d4b\u8bd5\u7248\u672c\uff1a\u7b2c[X]\u65e5\uff1b",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 20,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        658,
+                        198,
+                        668
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                658,
+                                198,
+                                668
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        658,
+                                        198,
+                                        668
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6700\u7ec8\u4ea4\u4ed8\uff1a\u7b2c $[\\mathrm{X}]$ \u65e5\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 21,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        684,
+                        411,
+                        695
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                684,
+                                411,
+                                695
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        684,
+                                        411,
+                                        695
+                                    ],
+                                    "score": 1.0,
+                                    "content": "3.3 \u4e59\u65b9\u903e\u671f\u4ea4\u4ed8\u7684\uff0c\u6bcf\u5ef6\u8fdf\u4e00\u65e5\u6309\u5408\u540c\u603b\u989d\u7684 0.1% \u652f\u4ed8\u8fdd\u7ea6\u91d1\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 22,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        709,
+                        184,
+                        721
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                709,
+                                184,
+                                721
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        709,
+                                        184,
+                                        721
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u56db\u6761 \u8d39\u7528\u4e0e\u652f\u4ed8",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 23,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        86,
+                        736,
+                        337,
+                        747
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                736,
+                                337,
+                                747
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        736,
+                                        337,
+                                        747
+                                    ],
+                                    "score": 1.0,
+                                    "content": "4.1 \u603b\u91d1\u989d\uff1a\u4eba\u6c11\u5e01 [XX] \u5143\uff08\u5927\u5199\uff1a[\u91d1\u989d\u5927\u5199]\uff09\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 24,
+                    "page_num": "page_0",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        74,
+                        157,
+                        85
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                74,
+                                157,
+                                85
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        74,
+                                        157,
+                                        85
+                                    ],
+                                    "score": 1.0,
+                                    "content": "4.2 \u4ed8\u6b3e\u65b9\u5f0f:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        100,
+                        307,
+                        111
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                100,
+                                307,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        100,
+                                        307,
+                                        111
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u9884\u4ed8\u6b3e\uff1a\u5408\u540c\u7b7e\u8ba2\u540e3\u4e2a\u5de5\u4f5c\u65e5\u5185\u652f\u4ed830%\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        126,
+                        263,
+                        137
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                126,
+                                263,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        126,
+                                        263,
+                                        137
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u4e2d\u671f\u6b3e\uff1a\u539f\u578b\u9a8c\u6536\u901a\u8fc7\u540e\u652f\u4ed8 40%:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        152,
+                        275,
+                        163
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                152,
+                                275,
+                                163
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        152,
+                                        275,
+                                        163
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u5c3e\u6b3e\uff1a\u9879\u76ee\u6700\u7ec8\u9a8c\u6536\u901a\u8fc7\u540e\u652f\u4ed830%\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        86,
+                        178,
+                        367,
+                        189
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                178,
+                                367,
+                                189
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        178,
+                                        367,
+                                        189
+                                    ],
+                                    "score": 1.0,
+                                    "content": "4.3 \u4e59\u65b9\u5e94\u5728\u6bcf\u6b21\u6536\u6b3e\u524d\u63d0\u4f9b\u5408\u6cd5\u6709\u6548\u7684\u589e\u503c\u7a0e\u4e13\u7528\u53d1\u7968\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        204,
+                        173,
+                        215
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                204,
+                                173,
+                                215
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        204,
+                                        173,
+                                        215
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e94\u6761 \u77e5\u8bc6\u4ea7\u6743",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        230,
+                        377,
+                        241
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                230,
+                                377,
+                                241
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        230,
+                                        377,
+                                        241
+                                    ],
+                                    "score": 1.0,
+                                    "content": "5.1 \u6e90\u4ee3\u7801\u5f52\u5c5e\uff1a\u7532\u65b9\u62e5\u6709\u4ea4\u4ed8\u7269\u4e2d\u6e90\u4ee3\u7801\u7684\u5168\u90e8\u77e5\u8bc6\u4ea7\u6743\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        257,
+                        505,
+                        285
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                257,
+                                505,
+                                285
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        257,
+                                        505,
+                                        285
+                                    ],
+                                    "score": 1.0,
+                                    "content": "5.2 \u4e59\u65b9\u6743\u5229\uff1a\u4e59\u65b9\u4fdd\u7559\u5f00\u53d1\u8fc7\u7a0b\u4e2d\u4ea7\u751f\u7684\u901a\u7528\u6280\u672f\u6846\u67b6\u7684\u8457\u4f5c\u6743\uff0c\u4f46\u4e0d\u5f97\u7528\u4e8e\u5176\u4ed6\u9879 \u76ee\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        300,
+                        505,
+                        329
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                300,
+                                505,
+                                329
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        300,
+                                        505,
+                                        329
+                                    ],
+                                    "score": 1.0,
+                                    "content": "5.3 \u4fdd\u5bc6\u4e49\u52a1\uff1a\u53cc\u65b9\u5e94\u5bf9\u9879\u76ee\u6d89\u53ca\u7684\u5546\u4e1a\u79d8\u5bc6\u3001\u6280\u672f\u8d44\u6599\u7b49\u4fdd\u5bc6\uff0c\u671f\u9650\u4e3a\u5408\u540c\u7ec8\u6b62\u540e5\u5e74\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        344,
+                        184,
+                        355
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                344,
+                                184,
+                                355
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        344,
+                                        184,
+                                        355
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u516d\u6761 \u9a8c\u6536\u4e0e\u7ef4\u62a4",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        371,
+                        158,
+                        382
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                371,
+                                158,
+                                382
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        371,
+                                        158,
+                                        382
+                                    ],
+                                    "score": 1.0,
+                                    "content": "6.1 \u9a8c\u6536\u6d41\u7a0b:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        397,
+                        389,
+                        407
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                397,
+                                389,
+                                407
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        397,
+                                        389,
+                                        407
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7532\u65b9\u5e94\u5728\u6536\u5230\u6d4b\u8bd5\u7248\u672c\u540e5\u4e2a\u5de5\u4f5c\u65e5\u5185\u5b8c\u6210\u6d4b\u8bd5\u5e76\u53cd\u9988\u95ee\u9898\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        422,
+                        433,
+                        433
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                422,
+                                433,
+                                433
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        422,
+                                        433,
+                                        433
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u4e59\u65b9\u4fee\u590d\u95ee\u9898\u540e\u63d0\u4ea4\u6700\u7ec8\u7248\u672c\uff0c\u7532\u65b9\u5e94\u57283\u4e2a\u5de5\u4f5c\u65e5\u5185\u7b7e\u7f72\u9a8c\u6536\u62a5\u544a\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        86,
+                        449,
+                        486,
+                        478
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                449,
+                                486,
+                                478
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        449,
+                                        486,
+                                        478
+                                    ],
+                                    "score": 1.0,
+                                    "content": "6.2 \u514d\u8d39\u7ef4\u62a4\u671f\uff1a\u81ea\u9a8c\u6536\u901a\u8fc7\u4e4b\u65e5\u8d77 12 \u4e2a\u6708 \u5185\uff0c\u4e59\u65b9\u63d0\u4f9b\u514d\u8d39 bug \u4fee\u590d\u548c\u6280\u672f\u652f\u6301\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        493,
+                        173,
+                        504
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                493,
+                                173,
+                                504
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        493,
+                                        173,
+                                        504
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e03\u6761 \u8fdd\u7ea6\u8d23\u4efb",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        86,
+                        519,
+                        505,
+                        548
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                519,
+                                505,
+                                548
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        519,
+                                        505,
+                                        548
+                                    ],
+                                    "score": 1.0,
+                                    "content": "7.1 \u82e5\u7532\u65b9\u672a\u6309\u7ea6\u5b9a\u4ed8\u6b3e\uff0c\u4e59\u65b9\u6709\u6743\u6682\u505c\u5f00\u53d1\u76f4\u81f3\u6b3e\u9879\u7ed3\u6e05\uff0c\u5e76\u8ffd\u7a76\u903e\u671f\u5229\u606f\uff08\u65e5\u5229\u7387 0.05%\uff09\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 15
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        563,
+                        490,
+                        592
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                563,
+                                490,
+                                592
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        563,
+                                        490,
+                                        592
+                                    ],
+                                    "score": 1.0,
+                                    "content": "7.2 \u82e5\u4e59\u65b9\u4ea4\u4ed8\u7269\u4e0d\u7b26\u5408\u9a8c\u6536\u6807\u51c6\uff0c\u5e94\u5728 10 \u4e2a\u5de5\u4f5c\u65e5\u5185 \u514d\u8d39\u6574\u6539\uff1b\u903e\u671f\u672a\u6574\u6539\u7684\uff0c \u7532\u65b9\u6709\u6743\u89e3\u9664\u5408\u540c\u5e76\u8981\u6c42\u9000\u8fd8\u5df2\u4ed8\u6b3e\u9879\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 16
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        607,
+                        172,
+                        618
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                607,
+                                172,
+                                618
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        607,
+                                        172,
+                                        618
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u516b\u6761 \u4e0d\u53ef\u6297\u529b",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 17
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        633,
+                        490,
+                        662
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                633,
+                                490,
+                                662
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        633,
+                                        490,
+                                        662
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u56e0\u81ea\u7136\u707e\u5bb3\u3001\u653f\u7b56\u8c03\u6574\u7b49\u4e0d\u53ef\u6297\u529b\u5bfc\u81f4\u5408\u540c\u65e0\u6cd5\u5c65\u884c\u7684\uff0c\u53d7\u5f71\u54cd\u65b9\u5e94\u53ca\u65f6\u901a\u77e5\u5bf9\u65b9\uff0c \u53cc\u65b9\u534f\u5546\u89e3\u51b3\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 18
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        677,
+                        172,
+                        688
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                677,
+                                172,
+                                688
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        677,
+                                        172,
+                                        688
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e5d\u6761 \u4e89\u8bae\u89e3\u51b3",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 19
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        704,
+                        503,
+                        732
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                704,
+                                503,
+                                732
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        704,
+                                        503,
+                                        732
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u56e0\u672c\u5408\u540c\u4ea7\u751f\u7684\u4e89\u8bae\uff0c\u53cc\u65b9\u5e94\u53cb\u597d\u534f\u5546\uff1b\u534f\u5546\u4e0d\u6210\u7684\uff0c\u63d0\u4ea4 [\u7532\u65b9\u6240\u5728\u5730] \u4eba\u6c11\u6cd5\u9662\u8bc9 \u8bbc\u89e3\u51b3\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 20
+                }
+            ],
+            "layout_bboxes": [],
+            "page_idx": 1,
+            "page_size": [
+                595.3200073242188,
+                841.9199829101562
+            ],
+            "_layout_tree": [],
+            "images": [],
+            "tables": [],
+            "interline_equations": [],
+            "discarded_blocks": [],
+            "need_drop": false,
+            "drop_reason": [],
+            "para_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        74,
+                        157,
+                        85
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                74,
+                                157,
+                                85
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        74,
+                                        157,
+                                        85
+                                    ],
+                                    "score": 1.0,
+                                    "content": "4.2 \u4ed8\u6b3e\u65b9\u5f0f:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        100,
+                        307,
+                        111
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                100,
+                                307,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        100,
+                                        307,
+                                        111
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u9884\u4ed8\u6b3e\uff1a\u5408\u540c\u7b7e\u8ba2\u540e3\u4e2a\u5de5\u4f5c\u65e5\u5185\u652f\u4ed830%\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        126,
+                        263,
+                        137
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                126,
+                                263,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        126,
+                                        263,
+                                        137
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u4e2d\u671f\u6b3e\uff1a\u539f\u578b\u9a8c\u6536\u901a\u8fc7\u540e\u652f\u4ed8 40%:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        152,
+                        275,
+                        163
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                152,
+                                275,
+                                163
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        152,
+                                        275,
+                                        163
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u5c3e\u6b3e\uff1a\u9879\u76ee\u6700\u7ec8\u9a8c\u6536\u901a\u8fc7\u540e\u652f\u4ed830%\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        86,
+                        178,
+                        367,
+                        189
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                178,
+                                367,
+                                189
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        178,
+                                        367,
+                                        189
+                                    ],
+                                    "score": 1.0,
+                                    "content": "4.3 \u4e59\u65b9\u5e94\u5728\u6bcf\u6b21\u6536\u6b3e\u524d\u63d0\u4f9b\u5408\u6cd5\u6709\u6548\u7684\u589e\u503c\u7a0e\u4e13\u7528\u53d1\u7968\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        204,
+                        173,
+                        215
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                204,
+                                173,
+                                215
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        204,
+                                        173,
+                                        215
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e94\u6761 \u77e5\u8bc6\u4ea7\u6743",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        230,
+                        377,
+                        241
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                230,
+                                377,
+                                241
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        230,
+                                        377,
+                                        241
+                                    ],
+                                    "score": 1.0,
+                                    "content": "5.1 \u6e90\u4ee3\u7801\u5f52\u5c5e\uff1a\u7532\u65b9\u62e5\u6709\u4ea4\u4ed8\u7269\u4e2d\u6e90\u4ee3\u7801\u7684\u5168\u90e8\u77e5\u8bc6\u4ea7\u6743\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        257,
+                        505,
+                        285
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                257,
+                                505,
+                                285
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        257,
+                                        505,
+                                        285
+                                    ],
+                                    "score": 1.0,
+                                    "content": "5.2 \u4e59\u65b9\u6743\u5229\uff1a\u4e59\u65b9\u4fdd\u7559\u5f00\u53d1\u8fc7\u7a0b\u4e2d\u4ea7\u751f\u7684\u901a\u7528\u6280\u672f\u6846\u67b6\u7684\u8457\u4f5c\u6743\uff0c\u4f46\u4e0d\u5f97\u7528\u4e8e\u5176\u4ed6\u9879 \u76ee\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        300,
+                        505,
+                        329
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                300,
+                                505,
+                                329
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        300,
+                                        505,
+                                        329
+                                    ],
+                                    "score": 1.0,
+                                    "content": "5.3 \u4fdd\u5bc6\u4e49\u52a1\uff1a\u53cc\u65b9\u5e94\u5bf9\u9879\u76ee\u6d89\u53ca\u7684\u5546\u4e1a\u79d8\u5bc6\u3001\u6280\u672f\u8d44\u6599\u7b49\u4fdd\u5bc6\uff0c\u671f\u9650\u4e3a\u5408\u540c\u7ec8\u6b62\u540e5\u5e74\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        344,
+                        184,
+                        355
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                344,
+                                184,
+                                355
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        344,
+                                        184,
+                                        355
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u516d\u6761 \u9a8c\u6536\u4e0e\u7ef4\u62a4",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        371,
+                        158,
+                        382
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                371,
+                                158,
+                                382
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        371,
+                                        158,
+                                        382
+                                    ],
+                                    "score": 1.0,
+                                    "content": "6.1 \u9a8c\u6536\u6d41\u7a0b:",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        397,
+                        389,
+                        407
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                397,
+                                389,
+                                407
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        397,
+                                        389,
+                                        407
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7532\u65b9\u5e94\u5728\u6536\u5230\u6d4b\u8bd5\u7248\u672c\u540e5\u4e2a\u5de5\u4f5c\u65e5\u5185\u5b8c\u6210\u6d4b\u8bd5\u5e76\u53cd\u9988\u95ee\u9898\uff1a",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        422,
+                        433,
+                        433
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                422,
+                                433,
+                                433
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        422,
+                                        433,
+                                        433
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u4e59\u65b9\u4fee\u590d\u95ee\u9898\u540e\u63d0\u4ea4\u6700\u7ec8\u7248\u672c\uff0c\u7532\u65b9\u5e94\u57283\u4e2a\u5de5\u4f5c\u65e5\u5185\u7b7e\u7f72\u9a8c\u6536\u62a5\u544a\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        86,
+                        449,
+                        486,
+                        478
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                449,
+                                486,
+                                478
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        449,
+                                        486,
+                                        478
+                                    ],
+                                    "score": 1.0,
+                                    "content": "6.2 \u514d\u8d39\u7ef4\u62a4\u671f\uff1a\u81ea\u9a8c\u6536\u901a\u8fc7\u4e4b\u65e5\u8d77 12 \u4e2a\u6708 \u5185\uff0c\u4e59\u65b9\u63d0\u4f9b\u514d\u8d39 bug \u4fee\u590d\u548c\u6280\u672f\u652f\u6301\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        493,
+                        173,
+                        504
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                493,
+                                173,
+                                504
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        493,
+                                        173,
+                                        504
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e03\u6761 \u8fdd\u7ea6\u8d23\u4efb",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        86,
+                        519,
+                        505,
+                        548
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                519,
+                                505,
+                                548
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        519,
+                                        505,
+                                        548
+                                    ],
+                                    "score": 1.0,
+                                    "content": "7.1 \u82e5\u7532\u65b9\u672a\u6309\u7ea6\u5b9a\u4ed8\u6b3e\uff0c\u4e59\u65b9\u6709\u6743\u6682\u505c\u5f00\u53d1\u76f4\u81f3\u6b3e\u9879\u7ed3\u6e05\uff0c\u5e76\u8ffd\u7a76\u903e\u671f\u5229\u606f\uff08\u65e5\u5229\u7387 0.05%\uff09\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 15,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        563,
+                        490,
+                        592
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                563,
+                                490,
+                                592
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        563,
+                                        490,
+                                        592
+                                    ],
+                                    "score": 1.0,
+                                    "content": "7.2 \u82e5\u4e59\u65b9\u4ea4\u4ed8\u7269\u4e0d\u7b26\u5408\u9a8c\u6536\u6807\u51c6\uff0c\u5e94\u5728 10 \u4e2a\u5de5\u4f5c\u65e5\u5185 \u514d\u8d39\u6574\u6539\uff1b\u903e\u671f\u672a\u6574\u6539\u7684\uff0c \u7532\u65b9\u6709\u6743\u89e3\u9664\u5408\u540c\u5e76\u8981\u6c42\u9000\u8fd8\u5df2\u4ed8\u6b3e\u9879\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 16,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        607,
+                        172,
+                        618
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                607,
+                                172,
+                                618
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        607,
+                                        172,
+                                        618
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u516b\u6761 \u4e0d\u53ef\u6297\u529b",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 17,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        633,
+                        490,
+                        662
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                633,
+                                490,
+                                662
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        633,
+                                        490,
+                                        662
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u56e0\u81ea\u7136\u707e\u5bb3\u3001\u653f\u7b56\u8c03\u6574\u7b49\u4e0d\u53ef\u6297\u529b\u5bfc\u81f4\u5408\u540c\u65e0\u6cd5\u5c65\u884c\u7684\uff0c\u53d7\u5f71\u54cd\u65b9\u5e94\u53ca\u65f6\u901a\u77e5\u5bf9\u65b9\uff0c \u53cc\u65b9\u534f\u5546\u89e3\u51b3\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 18,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        677,
+                        172,
+                        688
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                677,
+                                172,
+                                688
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        677,
+                                        172,
+                                        688
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u4e5d\u6761 \u4e89\u8bae\u89e3\u51b3",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 19,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        87,
+                        704,
+                        503,
+                        732
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                704,
+                                503,
+                                732
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        704,
+                                        503,
+                                        732
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u56e0\u672c\u5408\u540c\u4ea7\u751f\u7684\u4e89\u8bae\uff0c\u53cc\u65b9\u5e94\u53cb\u597d\u534f\u5546\uff1b\u534f\u5546\u4e0d\u6210\u7684\uff0c\u63d0\u4ea4 [\u7532\u65b9\u6240\u5728\u5730] \u4eba\u6c11\u6cd5\u9662\u8bc9 \u8bbc\u89e3\u51b3\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 20,
+                    "page_num": "page_1",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        74,
+                        172,
+                        85
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                74,
+                                172,
+                                85
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        74,
+                                        172,
+                                        85
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u5341\u6761 \u5176\u4ed6\u6761\u6b3e",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        100,
+                        470,
+                        110
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                100,
+                                470,
+                                110
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        100,
+                                        470,
+                                        110
+                                    ],
+                                    "score": 1.0,
+                                    "content": "10.1 \u672c\u5408\u540c\u672a\u5c3d\u4e8b\u5b9c\uff0c\u53cc\u65b9\u53ef\u7b7e\u8ba2\u8865\u5145\u534f\u8bae\uff0c\u8865\u5145\u534f\u8bae\u4e0e\u672c\u5408\u540c\u5177\u6709\u540c\u7b49\u6548\u529b\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        126,
+                        416,
+                        137
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                126,
+                                416,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        126,
+                                        416,
+                                        137
+                                    ],
+                                    "score": 1.0,
+                                    "content": "10.2 \u672c\u5408\u540c\u4e00\u5f0f\u4e24\u4efd\uff0c\u7532\u4e59\u53cc\u65b9\u5404\u6267\u4e00\u4efd\uff0c\u81ea\u7b7e\u5b57\u76d6\u7ae0\u4e4b\u65e5\u8d77\u751f\u6548\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        267,
+                        152,
+                        325,
+                        163
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                267,
+                                152,
+                                325,
+                                163
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        267,
+                                        152,
+                                        325,
+                                        163
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6807\u7684\u7269\u6e05\u5355",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        89,
+                        174,
+                        508,
+                        224
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                89,
+                                174,
+                                508,
+                                224
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        89,
+                                        174,
+                                        508,
+                                        224
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                89,
+                                                174,
+                                                508,
+                                                224
+                                            ],
+                                            "score": 1.0,
+                                            "html": "<table><tr><td>\u6807\u7684\u7269\u540d\u79f0</td><td>\u6807\u7684\u7269\u7f16\u53f7</td><td>\u6807\u7684\u7269\u6570\u91cf</td></tr><tr><td>A</td><td>2233</td><td>1</td></tr><tr><td>B</td><td>4457</td><td>2</td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "10e00ba68e0a974849050a4f2206901ea98cea8d887d33cda3723c5b0722c3cc.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4
+                        }
+                    ],
+                    "index": 4
+                }
+            ],
+            "layout_bboxes": [],
+            "page_idx": 2,
+            "page_size": [
+                595.3200073242188,
+                841.9199829101562
+            ],
+            "_layout_tree": [],
+            "images": [],
+            "tables": [
+                {
+                    "type": "table",
+                    "bbox": [
+                        89,
+                        174,
+                        508,
+                        224
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                89,
+                                174,
+                                508,
+                                224
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        89,
+                                        174,
+                                        508,
+                                        224
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                89,
+                                                174,
+                                                508,
+                                                224
+                                            ],
+                                            "score": 1.0,
+                                            "html": "<table><tr><td>\u6807\u7684\u7269\u540d\u79f0</td><td>\u6807\u7684\u7269\u7f16\u53f7</td><td>\u6807\u7684\u7269\u6570\u91cf</td></tr><tr><td>A</td><td>2233</td><td>1</td></tr><tr><td>B</td><td>4457</td><td>2</td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "10e00ba68e0a974849050a4f2206901ea98cea8d887d33cda3723c5b0722c3cc.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4
+                        }
+                    ],
+                    "index": 4
+                }
+            ],
+            "interline_equations": [],
+            "discarded_blocks": [],
+            "need_drop": false,
+            "drop_reason": [],
+            "para_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        87,
+                        74,
+                        172,
+                        85
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                74,
+                                172,
+                                85
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        74,
+                                        172,
+                                        85
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u7b2c\u5341\u6761 \u5176\u4ed6\u6761\u6b3e",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "page_num": "page_2",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        100,
+                        470,
+                        110
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                100,
+                                470,
+                                110
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        100,
+                                        470,
+                                        110
+                                    ],
+                                    "score": 1.0,
+                                    "content": "10.1 \u672c\u5408\u540c\u672a\u5c3d\u4e8b\u5b9c\uff0c\u53cc\u65b9\u53ef\u7b7e\u8ba2\u8865\u5145\u534f\u8bae\uff0c\u8865\u5145\u534f\u8bae\u4e0e\u672c\u5408\u540c\u5177\u6709\u540c\u7b49\u6548\u529b\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "page_num": "page_2",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        88,
+                        126,
+                        416,
+                        137
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                88,
+                                126,
+                                416,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        126,
+                                        416,
+                                        137
+                                    ],
+                                    "score": 1.0,
+                                    "content": "10.2 \u672c\u5408\u540c\u4e00\u5f0f\u4e24\u4efd\uff0c\u7532\u4e59\u53cc\u65b9\u5404\u6267\u4e00\u4efd\uff0c\u81ea\u7b7e\u5b57\u76d6\u7ae0\u4e4b\u65e5\u8d77\u751f\u6548\u3002",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "page_num": "page_2",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        267,
+                        152,
+                        325,
+                        163
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                267,
+                                152,
+                                325,
+                                163
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        267,
+                                        152,
+                                        325,
+                                        163
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u6807\u7684\u7269\u6e05\u5355",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "page_num": "page_2",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        89,
+                        174,
+                        508,
+                        224
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                89,
+                                174,
+                                508,
+                                224
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        89,
+                                        174,
+                                        508,
+                                        224
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                89,
+                                                174,
+                                                508,
+                                                224
+                                            ],
+                                            "score": 1.0,
+                                            "html": "<table><tr><td>\u6807\u7684\u7269\u540d\u79f0</td><td>\u6807\u7684\u7269\u7f16\u53f7</td><td>\u6807\u7684\u7269\u6570\u91cf</td></tr><tr><td>A</td><td>2233</td><td>1</td></tr><tr><td>B</td><td>4457</td><td>2</td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "10e00ba68e0a974849050a4f2206901ea98cea8d887d33cda3723c5b0722c3cc.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4
+                        }
+                    ],
+                    "index": 4,
+                    "page_num": "page_2",
+                    "page_size": [
+                        595.3200073242188,
+                        841.9199829101562
+                    ]
+                }
+            ]
+        }
+    ],
+    "_parse_type": "ocr",
+    "_version_name": "1.1.0"
+}

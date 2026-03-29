@@ -1,0 +1,11 @@
+--- /root/pdf2excel/backend/tmp_copy/pdf_parse_union_core_v2_llm.py.bak	2026-02-24 15:31:51.208190541 +0800
++++ /root/MonkeyOCR/magic_pdf/pdf_parse_union_core_v2_llm.py	2026-02-24 15:32:31.191189856 +0800
+@@ -92,7 +92,7 @@
+         content = __replace_ligatures(content)
+         span['content'] = __replace_0xfffd(content)
+ 
+-    del span['chars']
++    # del span['chars']
+ 
+ 
+ LINE_STOP_FLAG = ('.', '!', '?', '。', '！', '？', ')', '）', '"', '”', ':', '：', ';', '；', ']', '】', '}', '}', '>', '》', '、', ',', '，', '-', '—', '–',)

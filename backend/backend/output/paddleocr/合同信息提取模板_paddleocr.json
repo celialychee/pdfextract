@@ -1,0 +1,278 @@
+{
+    "input_path": "./input/合同信息提取模板.pdf",
+    "page_index": 0,
+    "page_count": 1,
+    "width": 1191,
+    "height": 1684,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": true,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "合同编号:1234567",
+            "block_bbox": [
+                177,
+                150,
+                355,
+                176
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    177.0,
+                    150.0
+                ],
+                [
+                    355.0,
+                    150.0
+                ],
+                [
+                    355.0,
+                    176.0
+                ],
+                [
+                    177.0,
+                    176.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "甲方:甲公司",
+            "block_bbox": [
+                178,
+                201,
+                299,
+                228
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    178.0,
+                    201.0
+                ],
+                [
+                    299.0,
+                    201.0
+                ],
+                [
+                    299.0,
+                    228.0
+                ],
+                [
+                    178.0,
+                    228.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "乙方：乙公司",
+            "block_bbox": [
+                178,
+                253,
+                298,
+                279
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    178.0,
+                    253.0
+                ],
+                [
+                    298.0,
+                    253.0
+                ],
+                [
+                    298.0,
+                    279.0
+                ],
+                [
+                    178.0,
+                    279.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>标的物名称</td><td>标的物编号</td><td>标的物数量</td></tr><tr><td>A</td><td>2233</td><td>1</td></tr><tr><td>B</td><td>4457</td><td>2</td></tr></table>",
+            "block_bbox": [
+                178,
+                300,
+                1017,
+                397
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    178.0,
+                    300.0
+                ],
+                [
+                    1017.0,
+                    300.0
+                ],
+                [
+                    1017.0,
+                    397.0
+                ],
+                [
+                    178.0,
+                    397.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8114355802536011,
+                "coordinate": [
+                    177,
+                    150,
+                    355,
+                    176
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        177.0,
+                        150.0
+                    ],
+                    [
+                        355.0,
+                        150.0
+                    ],
+                    [
+                        355.0,
+                        176.0
+                    ],
+                    [
+                        177.0,
+                        176.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8082796931266785,
+                "coordinate": [
+                    178,
+                    201,
+                    299,
+                    228
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        178.0,
+                        201.0
+                    ],
+                    [
+                        299.0,
+                        201.0
+                    ],
+                    [
+                        299.0,
+                        228.0
+                    ],
+                    [
+                        178.0,
+                        228.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7257688641548157,
+                "coordinate": [
+                    178,
+                    253,
+                    298,
+                    279
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        178.0,
+                        253.0
+                    ],
+                    [
+                        298.0,
+                        253.0
+                    ],
+                    [
+                        298.0,
+                        279.0
+                    ],
+                    [
+                        178.0,
+                        279.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9512771964073181,
+                "coordinate": [
+                    178,
+                    300,
+                    1017,
+                    397
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        178.0,
+                        300.0
+                    ],
+                    [
+                        1017.0,
+                        300.0
+                    ],
+                    [
+                        1017.0,
+                        397.0
+                    ],
+                    [
+                        178.0,
+                        397.0
+                    ]
+                ]
+            }
+        ]
+    }
+}
